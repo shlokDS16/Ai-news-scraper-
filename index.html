@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glaido | AI News</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-black text-white antialiased font-inter">
+    <div id="app" class="min-h-screen flex flex-col items-center">
+
+        <!-- Navbar / Header -->
+        <header class="w-full max-w-[1440px] px-8 py-6 flex items-center justify-between">
+            <!-- Left: Logo & Title -->
+            <div class="flex items-center gap-6">
+                <img src="assets/img/logo.png" alt="Glaido" class="h-8 object-contain">
+                <div class="h-6 w-px bg-gray-700"></div> <!-- Divider -->
+                <span class="text-2xl font-bold tracking-tight text-[#38BDF8] neon-text-glow">AI News</span>
+            </div>
+
+            <!-- Right: Stats -->
+            <div class="flex gap-4">
+                <div
+                    class="bg-[#111] border border-gray-800 rounded-lg px-6 py-3 flex flex-col items-center min-w-[100px]">
+                    <span class="text-2xl font-bold text-[#38BDF8]">{{ filteredArticles.length }}</span>
+                    <span class="text-[10px] uppercase tracking-wider text-gray-500 font-semibold">ARTICLES</span>
+                </div>
+                <div
+                    class="bg-[#111] border border-gray-800 rounded-lg px-6 py-3 flex flex-col items-center min-w-[100px]">
+                    <span class="text-2xl font-bold text-[#38BDF8]">{{ savedCount }}</span>
+                    <span class="text-[10px] uppercase tracking-wider text-gray-500 font-semibold">SAVED</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Filters & Actions -->
+        <div class="w-full max-w-[1440px] px-8 mb-10 flex items-center justify-between">
+            <div class="flex gap-4">
+                <button @click="filter = 'all'"
+                    :class="['nav-pill flex items-center gap-2', filter === 'all' ? 'active' : '']">
+                    <i data-lucide="globe" class="w-4 h-4"></i> All Sources
+                </button>
+                <button @click="filter = 'The Rundown AI'"
+                    :class="['nav-pill flex items-center gap-2', filter === 'The Rundown AI' ? 'active' : '']">
+                    <i data-lucide="newspaper" class="w-4 h-4"></i> The Rundown
+                </button>
+                <button @click="filter = 'Ben\'s Bites'"
+                    :class="['nav-pill flex items-center gap-2', filter === 'Ben\'s Bites' ? 'active' : '']">
+                    <i data-lucide="coffee" class="w-4 h-4"></i> Ben's Bites
+                </button>
+                <button @click="filter = 'Reddit'"
+                    :class="['nav-pill flex items-center gap-2', filter === 'Reddit' ? 'active' : '']">
+                    <i data-lucide="message-circle" class="w-4 h-4"></i> Reddit
+                </button>
+                <button @click="filter = 'saved'"
+                    :class="['nav-pill flex items-center gap-2', filter === 'saved' ? 'active' : '']">
+                    <i data-lucide="bookmark" class="w-4 h-4"></i> Saved
+                </button>
+            </div>
+
+            <button @click="refreshData"
+                class="text-sm font-semibold text-gray-400 hover:text-white flex items-center gap-2 transition-colors border border-gray-800 px-4 py-2 rounded-lg hover:border-gray-600">
+                <i data-lucide="refresh-cw" class="w-4 h-4"></i> Refresh
+            </button>
+        </div>
+
+        <!-- News Grid -->
+        <main class="w-full max-w-[1440px] px-8 pb-20">
+            <!-- Loading -->
+            <div v-if="loading" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                <div v-for="n in 4" :key="n" class="bg-[#111] rounded-2xl h-[400px] animate-pulse"></div>
+            </div>
+
+            <div v-else-if="filteredArticles.length === 0" class="text-center py-32 text-gray-600">
+                <i data-lucide="inbox" class="w-16 h-16 mx-auto mb-4 opacity-30"></i>
+                <p class="text-xl font-medium">No articles found.</p>
+            </div>
+
+            <div v-else class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3 gap-8">
+                <article v-for="article in filteredArticles" :key="article.id"
+                    class="group bg-[#0a0a0a] rounded-2xl border border-[#222] overflow-hidden hover:border-[#38BDF8] transition-all duration-300 flex flex-col h-full">
+                    <!-- Image Area -->
+                    <div class="relative w-full h-56 bg-gray-900 overflow-hidden">
+                        <img :src="article.image_url || getPlaceholder(article)"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100">
+                        <!-- Gradient Overlay -->
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#0a0a0a] to-transparent opacity-80"></div>
+
+                        <!-- Source Badge (Bottom Left) -->
+                        <span
+                            class="absolute bottom-4 left-4 bg-[#38BDF8] text-black text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wide">
+                            {{ article.source }}
+                        </span>
+
+                        <!-- Actions (Bottom Right) -->
+                        <div class="absolute bottom-4 right-4 flex gap-2">
+                            <button @click.stop="deleteArticle(article)"
+                                class="p-2 rounded-full bg-black/50 backdrop-blur hover:bg-red-500 hover:text-white text-gray-400 transition-all group/btn"
+                                title="Delete">
+                                <i data-lucide="trash-2" class="w-4 h-4"></i>
+                            </button>
+                            <button @click.stop="toggleSave(article)"
+                                class="p-2 rounded-full bg-black/50 backdrop-blur hover:bg-red-600 hover:text-white transition-all group/btn"
+                                title="Save">
+                                <i :data-lucide="article.is_saved ? 'heart' : 'heart'"
+                                    :class="['w-4 h-4', article.is_saved ? 'fill-red-600 text-red-600 group-hover/btn:fill-white group-hover/btn:text-white' : 'text-gray-300']">
+                                </i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Content -->
+                    <div class="p-6 flex-1 flex flex-col">
+                        <a :href="article.url" target="_blank" class="block group-hover:opacity-100">
+                            <h2
+                                class="text-xl font-bold text-white mb-3 leading-tight group-hover:text-[#38BDF8] transition-colors line-clamp-3">
+                                {{ article.title }}
+                            </h2>
+                            <p v-if="article.summary" class="text-gray-400 text-sm leading-relaxed line-clamp-3 mb-4">
+                                {{ article.summary }}
+                            </p>
+                        </a>
+
+                        <!-- Footer -->
+                        <div class="mt-auto pt-4 border-t border-[#222] flex justify-between items-center">
+                            <span class="text-xs text-gray-500 font-medium">{{ timeAgo(article.published_at) }}</span>
+                            <div class="flex gap-2" v-if="article.tags && article.tags.length">
+                                <span class="text-[10px] text-gray-400">#{{ article.tags[0] }}</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </main>
+
+    </div>
+    <script src="assets/js/app.js"></script>
+</body>
+
+</html>

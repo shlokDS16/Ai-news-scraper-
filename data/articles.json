@@ -1,0 +1,538 @@
+{
+  "last_updated": "2026-02-08T20:57:17.007629",
+  "articles": [
+    {
+      "id": "3e108dd5-f2f8-426c-a396-6ef1764f1cbe",
+      "title": "Exclusive: Microsoft's hybrid AI visionPLUS: Copilot+ PCs, NPUs, agentic AI, and moreRowan Cheung",
+      "url": "https://www.therundown.ai/p/microsofts-hybrid-ai-vision",
+      "source": "The Rundown AI",
+      "published_at": "2026-02-08T20:57:15.660297",
+      "summary": null,
+      "image_url": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/baf4ea6d-ee25-4ca7-8f81-a3f868c2b138/NPU_cover.png",
+      "tags": [
+        "AI News"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "48d17d95-fb2d-463b-a650-bb5b016ca69e",
+      "title": "Dropbox redefines the future of work with DashDropbox\u2019s Fall 2025 release brings AI deeper into teams workflowsRowan Cheung",
+      "url": "https://www.therundown.ai/p/dropbox-redefines-the-future-of-work-with-dash",
+      "source": "The Rundown AI",
+      "published_at": "2026-02-08T20:57:15.660297",
+      "summary": null,
+      "image_url": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/14108b98-32cf-42ee-9ddc-0a3c56b262f8/Dropbox_cover.png",
+      "tags": [
+        "AI News"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "df59e9dd-1735-4d74-a576-b8232ae90f79",
+      "title": "Exclusive: UiPath launches next-gen platform for 'Agentic Automation'PLUS: How agents are transforming the future of workRowan Cheung",
+      "url": "https://www.therundown.ai/p/ui-path-launches-agentic-automation-platform",
+      "source": "The Rundown AI",
+      "published_at": "2026-02-08T20:57:15.660297",
+      "summary": null,
+      "image_url": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/f3c8478c-c1d1-43a4-a9c9-181357654930/uipath_cover.jpg",
+      "tags": [
+        "AI News"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "a160056a-714a-4b76-bb14-fbb02c6e00b5",
+      "title": "Exclusive: Cisco launches AI DefensePLUS: Free event to learn from OpenAI, Scale AI, and moreRowan Cheung, +1",
+      "url": "https://www.therundown.ai/p/cisco-announces-ai-defense",
+      "source": "The Rundown AI",
+      "published_at": "2026-02-08T20:57:15.660297",
+      "summary": null,
+      "image_url": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/77950a19-2d30-49da-bb0b-c81bfc121c12/1-cover.jpg",
+      "tags": [
+        "AI News"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "afe986ce-c931-4f65-af08-090f9ef06ab4",
+      "title": "Exclusive: Microsoft AI launches Copilot VisionPLUS: Infinite memory, AI companions, AI agents, and moreRowan Cheung, +1",
+      "url": "https://www.therundown.ai/p/microsoft-ai-launches-copilot-vision",
+      "source": "The Rundown AI",
+      "published_at": "2026-02-08T20:57:15.660297",
+      "summary": null,
+      "image_url": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/c31e44b2-abbb-41c9-8866-c0e9c570fb11/1_miscrosoft__2_.jpg",
+      "tags": [
+        "AI News"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "eec307ea-3ca7-4a98-8e9b-56d67c058f9a",
+      "title": "OpenAI, Anthropic fight on the frontierPLUS: Cut down reporting times with Claude in ExcelZach Mink, +4",
+      "url": "https://www.therundown.ai/p/openai-anthropic-fight-on-the-frontier",
+      "source": "The Rundown AI",
+      "published_at": "2026-02-08T20:57:15.660297",
+      "summary": null,
+      "image_url": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/4b43908f-18f5-4f1c-ab32-619ad9ccdcd3/6e29759b50e8b3a8363b38b1f573d854df968671-3840x2160.jpg",
+      "tags": [
+        "AI News"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "7259111a-a492-427b-a5ff-32426f3c5548",
+      "title": "Anthropic\u2019s ad-free campaign takes aim at OpenAIPLUS: Set up a coordinated coding team with the Codex AppZach Mink, +4",
+      "url": "https://www.therundown.ai/p/anthropics-ad-free-campaign-takes-aim-at-openai",
+      "source": "The Rundown AI",
+      "published_at": "2026-02-08T20:57:15.660297",
+      "summary": null,
+      "image_url": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/403cd88c-1513-4ca1-b242-c78c6d31271e/adsclaude.jpg",
+      "tags": [
+        "AI News"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "14f18e22-9f7e-453f-b989-8232ef35fb3f",
+      "title": "Sam Altman\u2019s OpenAI succession planPLUS: Build a \"brand twin\" that writes in your exact voiceZach Mink, +4",
+      "url": "https://www.therundown.ai/p/sam-altmans-openai-succession-plan",
+      "source": "The Rundown AI",
+      "published_at": "2026-02-08T20:57:15.660297",
+      "summary": null,
+      "image_url": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/050bdd77-5447-4eec-8464-f1ce1e73b39f/1770159130973.png",
+      "tags": [
+        "AI News"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "e320cba2-05a8-46d6-a25d-f129f774f979",
+      "title": "xAI joins SpaceX in mega-mergerPLUS: OpenAI launches Codex App as \u201ccommand center\u201d for agentsZach Mink, +4",
+      "url": "https://www.therundown.ai/p/xai-joins-spacex-in-mega-merger",
+      "source": "The Rundown AI",
+      "published_at": "2026-02-08T20:57:15.660297",
+      "summary": null,
+      "image_url": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/c6968ff7-a66e-4956-9ec9-cc060ac786f0/1770074164289.png",
+      "tags": [
+        "AI News"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "a13183b0-795a-4e00-9373-ec2aab0a923f",
+      "title": "AI agents get their own social networkPLUS: A Claude Cowork system for video clipping and editingZach Mink, +4",
+      "url": "https://www.therundown.ai/p/ai-agents-get-their-own-social-network",
+      "source": "The Rundown AI",
+      "published_at": "2026-02-08T20:57:15.660297",
+      "summary": null,
+      "image_url": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/faf4c407-1dac-4e49-81e5-657714e67e13/moltbook.jpg",
+      "tags": [
+        "AI News"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "af0ece8c-589e-43e8-8a76-6dd129e9f5d7",
+      "title": "xAI's Grok Imagine climbs the leaderboardsPLUS: Build a competitor database with Claude CoworkZach Mink, +4",
+      "url": "https://www.therundown.ai/p/xais-grok-imagine-climbs-the-leaderboards",
+      "source": "The Rundown AI",
+      "published_at": "2026-02-08T20:57:15.660297",
+      "summary": null,
+      "image_url": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/9055e8ec-6396-4240-af16-aa79200edbe4/imagineleaderboard.jpg",
+      "tags": [
+        "AI News"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "f6f9c541-5366-4be3-8930-e3b99a3e4ac8",
+      "title": "Chrome gets agentic AI upgradePLUS: Moltbot (Clawdbot) installation guide & how to use itZach Mink, +4",
+      "url": "https://www.therundown.ai/p/chrome-gets-agentic-ai-upgrade",
+      "source": "The Rundown AI",
+      "published_at": "2026-02-08T20:57:15.660297",
+      "summary": null,
+      "image_url": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/644e72ad-5c7a-4076-998e-b4c63b1a1a42/autobrowse.jpg",
+      "tags": [
+        "AI News"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "b93497f2-a9ad-40c0-ac7d-a65c72416f4e",
+      "title": "Viral AI agent molts past trademark troublePLUS: Moonshot\u2019s K2.5 open-source model rivals frontier labsZach Mink, +4",
+      "url": "https://www.therundown.ai/p/viral-ai-agent-molts-past-trademark-trouble",
+      "source": "The Rundown AI",
+      "published_at": "2026-02-08T20:57:15.660297",
+      "summary": null,
+      "image_url": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/a710fa6a-e058-4410-8b55-ab6bbca4453a/lobster.jpg",
+      "tags": [
+        "AI News"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "d91af0af-6161-495d-8f98-488d7d7ac185",
+      "title": "Exclusive interview: Sam Altman on Dev Day and AI's futurePLUS: Google releases Gemini Computer Use for AI browser controlZach Mink, +4",
+      "url": "https://www.therundown.ai/p/exclusive-interview-sam-altman-on-dev-day-and-ais-future",
+      "source": "The Rundown AI",
+      "published_at": "2026-02-08T20:57:15.660297",
+      "summary": null,
+      "image_url": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/5468a382-b239-49a7-8d5a-3b2a67eb3bfb/Sam_altman2.png",
+      "tags": [
+        "AI News"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "b231360b-c8e1-4da1-8111-0f24e8e1cc48",
+      "title": "Exclusive: The enterprise AI playbookBring AI to your data anywhere with security, trust, and governance baked inShubham Sharma, +2",
+      "url": "https://www.therundown.ai/p/exclusive-the-enterprise-ai-playbook",
+      "source": "The Rundown AI",
+      "published_at": "2026-02-08T20:57:15.660297",
+      "summary": null,
+      "image_url": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/9d254c68-a4f6-4baa-9343-07d6cd70c80e/Cloudera_cover2.png",
+      "tags": [
+        "AI News"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "9c859c24-d590-4acf-9bf3-949680e2be03",
+      "title": "Exclusive interview: Inside Meta's AI glasses master planMark Zuckerberg on neural control, superintelligence, and AI coachingRowan Cheung, +2",
+      "url": "https://www.therundown.ai/p/inside-metas-ai-glasses-master-plan",
+      "source": "The Rundown AI",
+      "published_at": "2026-02-08T20:57:15.660297",
+      "summary": null,
+      "image_url": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/685ab640-ee4e-49d3-b048-ffbd63c39e37/cover.png",
+      "tags": [
+        "AI News"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "7cd81f7f-0182-44ff-bed9-4392ae74bcf6",
+      "title": "\u201cAgents\u201d are mostly just chatbots with tools. The missing layer is accountability.",
+      "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1qzb4bl/agents_are_mostly_just_chatbots_with_tools_the/",
+      "source": "Reddit",
+      "published_at": "2026-02-08T20:31:56",
+      "summary": "I think the current \u201cagent\u201d wave is being framed wrong.\n\nWe keep arguing about:\n\n\t\u2022\twhich model is best\n\n\t\u2022\twhat prompt pattern works\n\n\t\u2022\twhat framework is winning\n\n\t\u2022\twhether agents are real\n\nBut the...",
+      "image_url": null,
+      "tags": [
+        "Discussion"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "d2476abd-266e-4bdf-ba72-099d61b06307",
+      "title": "Study finds AI reasoning models generate a \"society of thought\" with arguing voices inside their process",
+      "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1qzb16p/study_finds_ai_reasoning_models_generate_a/",
+      "source": "Reddit",
+      "published_at": "2026-02-08T20:28:45",
+      "summary": "[https://the-decoder.com/study-finds-ai-reasoning-models-generate-a-society-of-thought-with-arguing-voices-inside-their-process/](https://the-decoder.com/study-finds-ai-reasoning-models-generate-a-soc...",
+      "image_url": null,
+      "tags": [
+        "Technical"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "40ab82c8-6f68-4810-9da2-c1ad7ee10076",
+      "title": "From \"it can't even write a single piece of code\" to \"I don't even code anymore\" in 3 years",
+      "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1qzauaj/from_it_cant_even_write_a_single_piece_of_code_to/",
+      "source": "Reddit",
+      "published_at": "2026-02-08T20:20:48",
+      "summary": "ChatGPT came out 3 years ago.\u00a0**3 years**. It was nothing but a party trick that could create some lines of code with hallucinated libraries. Today, almost everyone uses AI to code and more often than...",
+      "image_url": null,
+      "tags": [
+        "Discussion"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "64a20ff8-ea28-4212-9eec-7ec142c0fbde",
+      "title": "Breaking free from monthly subscriptions: Is Cherry Studio + OpenRouter/Groq the ultimate \"pay-as-you-go\" setup?",
+      "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1qz94fz/breaking_free_from_monthly_subscriptions_is/",
+      "source": "Reddit",
+      "published_at": "2026-02-08T19:07:37",
+      "summary": "Hey everyone,\n\nI\u2019ve been thinking about changing my entire AI workflow and wanted to get some opinions from people who might have already tried this.\n\nMy usage pattern is very \"spiky.\" Some days I\u2019m c...",
+      "image_url": null,
+      "tags": [
+        "Discussion"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "eafddedf-9cd7-4432-ba36-ba6cc1abdf52",
+      "title": "AI tools or agents to speed up InDesign production for print-ready documents?",
+      "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1qz86p0/ai_tools_or_agents_to_speed_up_indesign/",
+      "source": "Reddit",
+      "published_at": "2026-02-08T18:24:07",
+      "summary": "I run a small business producing designed, printer-ready documents. We work primarily in InDesign and have three graphic designers, but production speed has become a bottleneck and is starting to impa...",
+      "image_url": null,
+      "tags": [
+        "Help"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "4b8a4e38-01d4-4ce4-9af0-fa5b8b49257a",
+      "title": "New York moves to ban new data centers, Jensen Huang says AI \"no longer hallucinates\" + 19 more AI stories (8 Feb 2026 recap)",
+      "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1qz7yfg/new_york_moves_to_ban_new_data_centers_jensen/",
+      "source": "Reddit",
+      "published_at": "2026-02-08T18:12:38",
+      "summary": "Here are the most important AI stories for the past 24 hours. Read the rest on [7min.ai](https://7min.ai/?date=2026-02-08&amp;expanded=true&amp;utm_source=reddit&amp;utm_medium=organic&amp;utm_campaig...",
+      "image_url": null,
+      "tags": [
+        "News"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "c66c1730-6c0c-4e73-a101-d0c05cc55373",
+      "title": "Got tired of crappy online timers....So i made my own",
+      "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1qz6m4k/got_tired_of_crappy_online_timersso_i_made_my_own/",
+      "source": "Reddit",
+      "published_at": "2026-02-08T16:58:53",
+      "summary": "I\u2019m writing my AS Levels soon and kept getting frustrated with online timers that were either packed with ads, super plain, or paused whenever my laptop went to sleep. So I built\u00a0**Chronos**, a simple...",
+      "image_url": null,
+      "tags": [
+        "Technical"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "3682cb7d-2090-4b0c-9156-ea2c97294ed4",
+      "title": "Mixture-of-Models routing beats single LLMs on SWE-Bench via task specialization",
+      "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1qz6hcz/mixtureofmodels_routing_beats_single_llms_on/",
+      "source": "Reddit",
+      "published_at": "2026-02-08T16:51:01",
+      "summary": "I\u2019ve been looking at per-task results on SWE-Bench Verified and noticed something that leaderboard averages hide: different models consistently solve\u00a0*different*\u00a0subsets of tasks.\n\nEven the top overal...",
+      "image_url": null,
+      "tags": [
+        "News"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "19462e98-e194-4490-bc4e-762da5fea318",
+      "title": "Which AI tool or model I should go for?",
+      "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1qz5xhb/which_ai_tool_or_model_i_should_go_for/",
+      "source": "Reddit",
+      "published_at": "2026-02-08T16:18:18",
+      "summary": "Planning to buy a heavy plan of any AI model or tool.\n\nNOT REQUESTING TOOLS HERE\n\nCame across HIGGSFIELD and Kling, if I have to buy one what should I go for??\n\nP.S for me its a heavy investment and w...",
+      "image_url": null,
+      "tags": [
+        "Discussion"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "568c0f82-9afb-4184-988f-ad7e161b5d64",
+      "title": "I stopped AI from ruining my digital marketing decisions across 50+ campaigns (2026) by forcing it to predict \u201chuman misuse\u201d",
+      "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1qz5tse/i_stopped_ai_from_ruining_my_digital_marketing/",
+      "source": "Reddit",
+      "published_at": "2026-02-08T16:12:10",
+      "summary": "AI is not necessarily indifferent to ideas in digital marketing. It fails at understanding how humans misuse those ideas.\n\nI noticed something that made me feel bad. AI would suggest a smart campaign,...",
+      "image_url": null,
+      "tags": [
+        "Discussion"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "15023e89-a57d-4359-be92-2098ecaaf76d",
+      "title": "Anthropic buys Super Bowl ads to slap OpenAI for selling ads in ChatGPT",
+      "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1qz5hfj/anthropic_buys_super_bowl_ads_to_slap_openai_for/",
+      "source": "Reddit",
+      "published_at": "2026-02-08T15:51:29",
+      "summary": "Anthropic is spending millions of dollars to air commercials during Sunday night's\u00a0[National Football League championship game](https://www.reuters.com/sports/everything-you-need-know-about-2026-super...",
+      "image_url": null,
+      "tags": [
+        "News"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "e7394386-fcf0-4b8b-8c1c-d85dd0582e0a",
+      "title": "Deterministic Thinking for Probabilistic Minds",
+      "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1qz4vjc/deterministic_thinking_for_probabilistic_minds/",
+      "source": "Reddit",
+      "published_at": "2026-02-08T15:14:44",
+      "summary": "\\*\\*Working on a passion, which i call \"intelligence module\" composed of decoupled retrievals, and graph build on the fly, composed only of vectors and code. I am building the Reasoning-as-a-Service.\\...",
+      "image_url": null,
+      "tags": [
+        "Technical"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "7a61f235-1c28-41f8-ad86-bf3790f18b69",
+      "title": "How many polar bears die when I ask chat gpt stuff",
+      "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1qz4e3q/how_many_polar_bears_die_when_i_ask_chat_gpt_stuff/",
+      "source": "Reddit",
+      "published_at": "2026-02-08T14:45:05",
+      "summary": "I want to use ChatGPT but people say it kills polar bears when you use it and I want to know the damages of using it before I do...",
+      "image_url": null,
+      "tags": [
+        "Discussion"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "77e86801-064d-4cd7-b313-8d365e54e4a4",
+      "title": "Labor force participation rate, will it be impacted in the near term by AI?",
+      "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1qz3dy1/labor_force_participation_rate_will_it_be/",
+      "source": "Reddit",
+      "published_at": "2026-02-08T13:43:33",
+      "summary": "One of the most important indicators of economic activity is the LFPR - [https://fred.stlouisfed.org/series/CIVPART](https://fred.stlouisfed.org/series/CIVPART)\n\nMany hands make for light work.\n\nWhen ...",
+      "image_url": null,
+      "tags": [
+        "Discussion"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "581e1da5-31d8-4306-8fac-352c0cba1378",
+      "title": "SaaS pricing timing feels rough. Bought annual plan days before a 2x offer went live. What\u2019s reasonable here?",
+      "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1qz2vq9/saas_pricing_timing_feels_rough_bought_annual/",
+      "source": "Reddit",
+      "published_at": "2026-02-08T13:12:55",
+      "summary": "I recently subscribed to an AI platform\u2019s Creator Annual plan for around $900. Just a couple of days later, they launched a 12+12 month promotion at essentially the same price.\n\nSupport says promotion...",
+      "image_url": null,
+      "tags": [
+        "Discussion"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "461a8531-c942-4681-a90b-8456ba5f71b9",
+      "title": "Vibe coding is old now",
+      "url": "https://www.bensbites.com/p/vibe-coding-is-old-now",
+      "source": "Ben's Bites",
+      "published_at": "2026-02-05T15:01:50",
+      "summary": "Anthropic's new ad, it's about... ads...",
+      "image_url": null,
+      "tags": [
+        "AI News"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "0c18eeaa-2f20-44c2-b7c1-95bc1ed794ea",
+      "title": "You don't need to be an engineer to build things",
+      "url": "https://www.bensbites.com/p/you-dont-need-to-be-an-engineer-to",
+      "source": "Ben's Bites",
+      "published_at": "2026-02-05T14:34:56",
+      "summary": "Why should they have all the fun?...",
+      "image_url": null,
+      "tags": [
+        "AI News"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "c602a054-abbd-43ca-b1e9-ffd14ad61bd8",
+      "title": "What's next for coding agents?",
+      "url": "https://www.bensbites.com/p/whats-next-for-coding-agents",
+      "source": "Ben's Bites",
+      "published_at": "2026-02-03T14:10:22",
+      "summary": "New UIs, lobsters and imagined worlds....",
+      "image_url": null,
+      "tags": [
+        "AI News"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "13878e20-de87-45db-a979-3237a671981a",
+      "title": "Writing research made easy",
+      "url": "https://www.bensbites.com/p/writing-research-made-easy",
+      "source": "Ben's Bites",
+      "published_at": "2026-01-29T14:20:19",
+      "summary": "Improving vision using code...",
+      "image_url": null,
+      "tags": [
+        "AI News"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "7b7cb864-3975-4f79-8524-6665230367eb",
+      "title": "Skills are taking over",
+      "url": "https://www.bensbites.com/p/skills-are-taking-over",
+      "source": "Ben's Bites",
+      "published_at": "2026-01-27T14:31:05",
+      "summary": "A new model I'm excited about...",
+      "image_url": null,
+      "tags": [
+        "AI News"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "784dab63-9e06-4b72-98da-fc19c7cd9bfd",
+      "title": "Using coding agents, if you're not technical",
+      "url": "https://www.bensbites.com/p/using-coding-agents-if-youre-not",
+      "source": "Ben's Bites",
+      "published_at": "2026-01-22T14:52:55",
+      "summary": "Vibe code with me today...",
+      "image_url": null,
+      "tags": [
+        "AI News"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "73d3dbe9-ed93-41f2-9553-50502696cabf",
+      "title": "Ads in your chats",
+      "url": "https://www.bensbites.com/p/ads-in-your-chats",
+      "source": "Ben's Bites",
+      "published_at": "2026-01-20T14:03:22",
+      "summary": "OpenAI made $20B in 2025...",
+      "image_url": null,
+      "tags": [
+        "AI News"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "7f7854e2-45fc-4a87-b6d6-6ca1f26e39f0",
+      "title": "Agents that keep running",
+      "url": "https://www.bensbites.com/p/agents-that-keep-running",
+      "source": "Ben's Bites",
+      "published_at": "2026-01-15T14:15:37",
+      "summary": "plus a promise of personalization and useful skills...",
+      "image_url": null,
+      "tags": [
+        "AI News"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "d5e8a564-fba4-4de6-b177-f7bd82fc120a",
+      "title": "Claude Code for everybody",
+      "url": "https://www.bensbites.com/p/claude-code-for-everybody",
+      "source": "Ben's Bites",
+      "published_at": "2026-01-13T14:03:42",
+      "summary": "What is Ralph Wiggum?...",
+      "image_url": null,
+      "tags": [
+        "AI News"
+      ],
+      "is_saved": false
+    },
+    {
+      "id": "403c8c4c-0b99-4756-b520-a890319fabc4",
+      "title": "Dr. ChatGPT will see you now",
+      "url": "https://www.bensbites.com/p/dr-chatgpt-will-see-you-now",
+      "source": "Ben's Bites",
+      "published_at": "2026-01-08T14:03:09",
+      "summary": "Claude desktop app has Claude Code now...",
+      "image_url": null,
+      "tags": [
+        "AI News"
+      ],
+      "is_saved": false
+    }
+  ]
+}
